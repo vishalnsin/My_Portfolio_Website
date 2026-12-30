@@ -7,7 +7,7 @@ export default function Home() {
     <main>
       <header className="sky">
         <p>Vishal Narayan Singh, Software Development Engineer</p>
-        <h1>I build the software that keeps mines moving.</h1>
+        <h2>I build the software that keeps mines moving.</h2>
         <p className="intro">Java, Spring Boot, Angular and React developer based in Chandigarh.</p>
         <Link className="go" to="/projects">View projects</Link>
         <Worksite />
