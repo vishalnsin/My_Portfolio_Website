@@ -1,0 +1,56 @@
+@import url('https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@800&family=Barlow:wght@400;700&display=swap');
+.page { --header-h: 0px; display: block; font: 1.05rem/1.6 Barlow, sans-serif; color: #fff4e0; background: #5a3421; padding-bottom: 70px; }
+h1, h2 { font-family: 'Big Shoulders Display', Impact, sans-serif; line-height: .95; margin: 0 0 1.5rem; }
+h1 { font-size: clamp(3.5rem, 12vw, 10rem); max-width: 10ch; }
+h2 { font-size: clamp(3rem, 8vw, 6rem); }
+#about, #experience, #study, #contact { scroll-margin-top: var(--header-h); }
+.sky, .layer { padding: clamp(4rem, 10vw, 9rem) max(6vw, 1rem); }
+.sky { min-height: 90svh; color: #20130d; background: linear-gradient(#7cc4e8, #ffd9a0); }
+.intro, .lead { max-width: 60ch; margin-bottom: 2rem; }
+.layer { margin-top: -40px; position: relative; clip-path: polygon(0 40px, 12% 8px, 27% 34px, 45% 0, 63% 30px, 80% 6px, 100% 36px, 100% 100%, 0 100%); }
+.soil { background: #8a4f2b; }
+.stone { background: #4a4e57; }
+.coal { background: #17161a; }
+.gold { background: #f2b21b; color: #20130d; }
+.go { display: inline-block; margin: 0 .75rem 1rem 0; padding: 1rem 1.8rem; font-weight: 700; text-decoration: none; background: #20130d; color: #fff; border: 3px solid #20130d; }
+.go.alt { background: none; color: inherit; }
+.go:hover, .go:focus-visible { translate: 0 -4px; box-shadow: 0 4px 0 #f2b21b; }
+.seam { display: grid; grid-template-columns: 180px 1fr; gap: 1rem; border-top: 2px dashed #fff4e055; padding: 1.2rem 0; }
+.seam p { display: flex; flex-wrap: wrap; gap: .8rem; margin: 0; }
+.rock { padding: .7rem 1.4rem; font-weight: 700; color: #20130d; background: #ffd9a0; clip-path: polygon(8% 0, 92% 6%, 100% 55%, 88% 100%, 10% 94%, 0 45%); transition: rotate .2s, scale .2s; }
+.rock:hover { rotate: -6deg; scale: 1.15; }
+article { max-width: 75ch; border-left: 6px solid #f2b21b; padding-left: 1.5rem; margin-bottom: 3rem; }
+.road { position: fixed; z-index: 20; inset: auto 0 0; height: 14px; background: #20130d; border-top: 2px solid #f2b21b; pointer-events: none; }
+.truck { position: absolute; bottom: 18px; left: 0; width: 84px; height: 36px; }
+.bed, .cab { position: absolute; bottom: 0; background: #f2b21b; border: 2px solid #20130d; }
+.bed { left: 0; width: 54px; height: 30px; clip-path: polygon(0 0, 100% 0, 84% 100%, 14% 100%); }
+.cab { right: 0; width: 28px; height: 36px; border-radius: 4px 10px 0 0; }
+.truck i { position: absolute; bottom: -12px; left: 10px; width: 18px; height: 18px; border-radius: 50%; background: #20130d; border: 4px dotted #aaa; }
+.truck i:last-child { left: 60px; }
+.truck { animation: haul 9s linear infinite; }
+.truck i { animation: spin 1s linear infinite; }
+@keyframes haul { from { left: -90px; } to { left: 100%; } }
+@keyframes spin { to { rotate: 1turn; } }
+
+.sky { padding-bottom: 40px; overflow: hidden; }
+.site { margin: 3rem calc(-1 * max(6vw, 1rem)) 0; }
+.site svg { display: block; width: 100%; min-width: 640px; }
+.boom { transform-origin: 175px 180px; animation: dig 6s ease-in-out infinite; }
+.stick { transform-origin: 260px 68px; animation: scoop 6s ease-in-out infinite; }
+.dumper { animation: load 12s ease-in-out infinite; }
+@keyframes dig { 0%, 100% { rotate: 14deg; } 50% { rotate: -14deg; } }
+@keyframes scoop { 0%, 100% { rotate: 25deg; } 50% { rotate: -20deg; } 70% { rotate: 35deg; } }
+@keyframes load { 0% { translate: 1050px; } 25%, 70% { translate: 320px; } 100% { translate: 1050px; } }
+
+.clay { background: #a8622f; }
+.layer { min-height: 80svh; }
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1.5rem; }
+.cards div { padding: 2rem; color: #20130d; background: #ffd9a0; border-bottom: 10px solid #20130d; transition: translate .25s; }
+.cards div:hover { translate: 0 -12px; }
+.cards h3 { font-size: 2rem; margin: 0; }
+@media (max-width: 600px) { .seam { grid-template-columns: 1fr; } }
+@media (prefers-reduced-motion: reduce) { .truck, .truck i, .boom, .stick, .dumper { animation: none; } .dumper { translate: 320px; } }
+body { margin: 0; }
+* { box-sizing: border-box; }
+.menu { position: absolute; top: 1rem; right: 6vw; z-index: 5; display: flex; gap: 1.5rem; }
+.menu a { color: #20130d; background: #ffd9a0; padding: .4rem .8rem; font-weight: 700; }
